@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins !important;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    background-color: #e9e3f1;
+}
+
+main {
+    width: 60%;
+    height: 50%;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.sidebar {
+    width: 18%;
+    min-height: 100vh;
+    background-color: #d0c3e2;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 2vh;
+    justify-content: top;
+
+}
+
+.sidebar button {
+    padding: 7px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10%;
+    font-size: 18px;
+}
+
+.conteiner {
+    display: flex;
+}
+
+.filtro {
+    display: inline-flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.filtro button {
+    padding: 2px 12px;
+    background-color: #efddf6;
+    color: #000000;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    justify-content: space-around;
+}
+
+#FiltroButtons {
+    display: inline-flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+#FiltroButtons button {
+    padding: 2px 12px;
+    background-color: #fcf4ff;
+    color: #000000;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    justify-content: space-around;
+    transition: 0.2s;
+}
+
+#FiltroButtons button:hover {
+    background-color: #a12ece;
+    color: #fcf4ff;
+}
+
+#FiltroButtons button.ativo {
+    background-color: #7b13a4;
+    color: #fcf4ff;
+}
+
+.cardSessao {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cardSessao h3 {
+    margin-bottom: 10px;
+}
+
+.statusSelect {
+    margin-top: 10px;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modalConteudo {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.hidden {
+    display: none;
+}
+
+#textoComentario {
+    width: 100%;
+    height: 100px;
+    margin: 10px 0;
+}
+
+/* Hamburger button */
+.hamburguer {
+    display: none;
+    /* escondido por padrão em telas grandes */
+    font-size: 2rem;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1001;
+}
+
+/* Sidebar padrão (desktop) */
+.sidebar {
+    width: 18%;
+    background-color: #d0c3e2;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    padding: 2vh;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Botões da sidebar */
+.sidebar button {
+    padding: 7px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10%;
+    font-size: 18px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hamburguer {
+        display: block;
+        /* mostrar botão em telas pequenas */
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        transform: translateX(-120%);
+        z-index: 1000;
+        width: 250px;
+        padding-top: 60px;
+    }
+
+    .sidebar.active {
+        transform: translateX(0);
+    }
+
+    .conteiner {
+        flex-direction: column;
+        /* main content abaixo da sidebar */
+    }
+
+    main.main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .filtro {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtro button {
+        width: 100%;
+    }
+
+}
+
+.notificacao-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.iconeNotificacao {
+    font-size: 24px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+
+#contadorNotificacao {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    padding: 3px 6px;
+}
+
+.painelNotificacao {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 250px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+}
+
+.notificacaoItem {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.hidden {
+    display: none;
+}

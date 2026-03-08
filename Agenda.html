@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ptbr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessões</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./Forms.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="conteiner">
+        <button id="btnHamburguer" class="hamburguer">☰</button>
+        <aside class="sidebar">
+            <button style="font-family: Poppins;" onclick="window.location.href='./index.html'">Início</button>
+            <button style="font-family: Poppins;" onclick="window.location.href='./pacientes.html'">Pacientes</button>
+            <button style="font-family: Poppins;" onclick="window.location.href='./Agenda.html'">Agenda</button>
+        </aside>
+        <main class="main-content">
+            <h1 style="font-family:Poppins;">Agenda</h1>
+            <div class="notificacao-container">
+            
+                <button id="btnNotificacao" class="iconeNotificacao">
+                    🔔
+                    <span id="contadorNotificacao">0</span>
+                </button>
+            
+                <div id="painelNotificacao" class="painelNotificacao hidden">
+                    <h3>Notificações</h3>
+                    <div id="listaNotificacoes"></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="filtro" id="FiltroButtons">
+                    <label style="font-family:Poppins;">Filtrar:</label>
+                    <button id="filtroTodas">Todas</button>
+                    <button id="filtroAgendadas">Agendadas</button>
+                    <button id="filtroCanceladas">Canceladas</button>
+                    <button id="filtroRealizadas">Realizadas</button>
+                </div>
+                <!-- BOTÃO NOVA SESSÃO -->
+                <button id="btnAbrir">Nova Sessão</button>
+
+                <!-- LISTA DE SESSÕES -->
+                <div id="SessaoConteiner1"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- MODAL FORM DE SESSÃO -->
+    <div class="modal hidden" id="modalForm">
+        <div id="FormConteiner">
+            <form id="formSessao">
+                <div>
+                    <label for="nomePaciente">Nome do paciente:</label>
+                    <input type="text" id="nomePaciente" placeholder="Nome do paciente">
+                    <div id="listaPacientes" class="hidden"></div>
+                </div>
+                <div>
+                    <label for="dataConsulta">Data da Consulta:</label>
+                    <input type="date" id="dataConsulta">
+                </div>
+                <div>
+                    <label for="horario">Horário:</label>
+                    <input type="time" id="horario">
+                </div>
+                <div>
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" id="telefone" maxlength="15" placeholder="(XX) XXXXX-XXXX">
+                </div>
+                <button type="submit">Salvar</button>
+                <button type="button" id="cancelarForm">Cancelar</button>
+            </form>
+        </div>
+    </div>
+    <!-- MODAL COMENTÁRIO -->
+    <div id="modalComentario" class="modal hidden">
+        <div class="modalConteudo">
+            <h2>Adicionar Comentário</h2>
+            <textarea id="textoComentario" placeholder="Digite o comentário"></textarea>
+            <button id="btnGravar">🎤 Gravar áudio</button>
+            <button id="btnParar">⏹ Parar gravação</button>
+            <audio id="audioPreview" controls class="hidden"></audio>
+            <div>
+                <button id="salvarComentario">Salvar</button>
+                <button id="cancelarComentario">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+    <script type="module" src="./firebase.js"></script>
+    <script type="module" src="./Sessoes.js"></script>
+    <script type="module" src="./Inicio.js"></script>
+    <script type="module" src="./Notificação.js"></script>
+
+</body>
+</html>

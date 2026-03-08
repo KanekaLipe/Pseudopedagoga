@@ -1,0 +1,145 @@
+#btnAbrir {
+    padding: 10px 10px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 200px;
+    margin-top: 5%;
+    align-content: flex-end;
+    font-size: 18px;
+    margin-left: 2%;
+    display: block;
+    margin-right: 10px;
+}
+
+#FormConteiner.hidden {
+    display: none;
+
+}
+
+#FormConteiner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(233, 230, 234, 0.6);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: 9999;
+}
+
+#formPaciente {
+    width: 600px;
+    padding: 50px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formPaciente div {
+    display: flex;
+    gap: 15px;
+}
+
+#formPaciente label {
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 1px;
+    margin-top: 8px;
+}
+
+#formPaciente input[type="text"],
+#formPaciente input[type="date"],
+#formPaciente input[type="email"],
+#formPaciente input[type="tel"] {
+    flex: 1;
+    padding: 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 60%;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#formPaciente button {
+    padding: 10px 20px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#formSessao {
+    width: 600px;
+    padding: 60px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formSessao div {
+    display: flex;
+}
+
+#formSessao label {
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 1px;
+    margin-top: 8px;
+}
+
+#formSessao input[type="text"],
+#formSessao input[type="date"],
+#formSessao input[type="time"],
+#formSessao input[type="tel"] {
+    flex: 1;
+    padding: 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 60px;
+    margin-left: 10px;
+    margin-right: 10px;
+    justify-content: flex-end;
+}
+
+#formSessao button {
+    padding: 10px 20px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#listaPacientes {
+    border: 1px solid #ccc;
+    background: white;
+    max-height: 150px;
+    overflow-y: auto;
+    position: absolute;
+    width: 15%;
+    z-index: 1000;
+    flex-direction: column;
+    margin-left: 30%;
+}
+
+#listaPacientes div:hover {
+    background: #f0f0f0;
+}

@@ -1,0 +1,111 @@
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2%;
+    margin-right: 8%;
+}
+
+.cardSessao {
+    background-color: #f9f9f9;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 250px;
+}
+#Home {
+    font-size: 50px;
+    font-weight: 6000;
+    margin-bottom: 20px;
+    font-family: Poppins;
+}
+.cardSessao :hover {
+    background-color: #9d9d9d63;
+    transition: 0.2s;
+}
+/* Hamburger button */
+.hamburguer {
+    display: none;
+    /* escondido por padrão em telas grandes */
+    font-size: 2rem;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1001;
+}
+
+/* Sidebar padrão (desktop) */
+.sidebar {
+    width: 18%;
+    background-color: #d0c3e2;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    padding: 2vh;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Botões da sidebar */
+.sidebar button {
+    padding: 7px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10%;
+    font-size: 18px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hamburguer {
+        display: block;
+        /* mostrar botão em telas pequenas */
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        transform: translateX(-120%);
+        z-index: 1000;
+        width: 250px;
+        padding-top: 60px;
+    }
+
+    .sidebar.active {
+        transform: translateX(0);
+    }
+
+    .conteiner {
+        flex-direction: column;
+        /* main content abaixo da sidebar */
+    }
+
+    main.main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px;
+    }
+}
+@media (max-width: 600px) {
+
+    .filtro {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtro button {
+        width: 100%;
+    }
+
+}

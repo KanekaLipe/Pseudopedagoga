@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ptbr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Inicio </title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./nqueroBO.css">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"rel="stylesheet">
+
+</head>
+<body>
+    <div class="conteiner">
+        <button id="btnHamburguer" class="hamburguer">☰</button>
+        <aside class="sidebar">
+            <button style="font-family: Poppins;" onclick="window.location.href='./index.html'">Início</button>
+            <button style="font-family: Poppins;" onclick="window.location.href='./pacientes.html'">Pacientes</button>
+            <button style="font-family: Poppins;" onclick="window.location.href='./Agenda.html'">Agenda</button>
+        </aside>
+        <main class="main-content" id="MainHome">
+            <div class="notificacao-container">
+                <button id="btnNotificacao" class="iconeNotificacao">
+                    🔔
+                    <span id="contadorNotificacao">0</span>
+                </button>
+                <div id="painelNotificacao" class="painelNotificacao hidden">
+                    <h3>Notificações</h3>
+                    <div id="listaNotificacoes"></div>
+                </div>
+            </div>
+            <div class="card">
+                <h2 style="font-family: Poppins;" id="Home"> Inicio </h2>
+                <h2 style="font-family: Poppins;" id="Home"> Consultas de Hoje </h2>
+                <div id="consultasHoje" class="cards-container"></div>
+            </div>
+        
+            <div class="card" id="CardCR">
+                <h2 style="font-family: Poppins;">Consultas Realizadas</h2>
+                <div id="consultasRealizadas" class="cards-container"></div>
+            </div>
+        
+            <div class="card" id="CardCC">
+                <h2 style="font-family: Poppins;">Consultas Canceladas</h2>
+                <div id="consultasCanceladas" class="cards-container"></div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="./Inicio.js"></script>
+    <script type ="module" src="./Script.js"></script>
+    <script type="module" src="./Notificação.js"></script>
+</body>
+</html>

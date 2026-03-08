@@ -1,0 +1,38 @@
+.card #Busca {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.card #Busca input[type="search"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 90%;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.card #Busca button {
+    padding: 10px 20px;
+    background-color: #af51cf;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.cardPaciente {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cardPaciente h3 {
+    margin-bottom: 10px;
+}
